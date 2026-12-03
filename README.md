@@ -2,6 +2,8 @@
 
 <a href="https://jihyo55oh.github.io/phase/"><picture><source media="(prefers-color-scheme: dark)" srcset="phase-dark.svg"><img src="phase-light.svg" alt="Phase" width="220"></picture></a>
 
+[Open Phase ›](https://jihyo55oh.github.io/phase/)
+
 <a href="https://jihyo55oh.github.io/phase/"><img src="phase.png" alt="Screenshot of Phase" width="720"></a>
 
 - Measures phase fractions in SEM micrographs
@@ -10,6 +12,8 @@
 - Lets numbers be compared and reproduced, fast
 
 <a href="https://jihyo55oh.github.io/AlloyCalc/"><picture><source media="(prefers-color-scheme: dark)" srcset="alloycalc-dark.svg"><img src="alloycalc-light.svg" alt="AlloyCalc" width="220"></picture></a>
+
+[Open AlloyCalc ›](https://jihyo55oh.github.io/AlloyCalc/)
 
 <a href="https://jihyo55oh.github.io/AlloyCalc/"><img src="alloycalc.png" alt="Screenshot of AlloyCalc" width="720"></a>
 
