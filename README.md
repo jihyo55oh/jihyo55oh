@@ -6,10 +6,10 @@
 
 <a href="https://jihyo55oh.github.io/phase/"><img src="phase.png" alt="Screenshot of Phase" width="720"></a>
 
-- Measures phase fractions in SEM micrographs
-- ImageJ and hand selection took long, and the settings were not recorded
-- Speeds up image processing
-- Lets numbers be compared and reproduced, fast
+- Measuring phase fractions with ImageJ and hand selection was slow, and the settings weren't recorded
+- Browser tool that thresholds SEM micrographs and exports the settings with each result
+- Less outlining by hand, and results that others can check and reproduce
+- Allows batch segmentation of a whole folder of SEM images, with mean ± SD by sample group
 
 ---
 
@@ -17,9 +17,9 @@
 
 <a href="https://jihyo55oh.github.io/AlloyCalc/"><img src="alloycalc.png" alt="Screenshot of AlloyCalc" width="720"></a>
 
-- Turns an at.% composition into element weights for arc melting
-- Replaces switching between spreadsheets
-- Reduces reading errors from switching
-- Allows weighing several alloys in parallel with minimal friction in between
+- Weighing for arc melting meant switching between spreadsheets, which invited reading errors
+- Browser tool that turns at.% into element weights and rescales the rest from the first one weighed
+- Several alloys weighed in parallel, with every number in one place
+- Allows totalling each element across all alloys, so you know how much to have on hand before starting
 
 Feedback & suggestions: jihyo55oh@gmail.com
